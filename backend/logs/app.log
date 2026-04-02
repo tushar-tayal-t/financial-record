@@ -1,0 +1,297 @@
+2026-03-29T13:11:27.214Z error: hello
+2026-03-29T16:56:12.868Z info: ✅ Database connected successfully
+2026-03-29T16:56:12.879Z info: ✅ Server running on port 5000
+2026-03-29T17:01:27.463Z info: ✅ Database connected successfully
+2026-03-29T17:01:27.470Z info: ✅ Server running on port 5000
+2026-03-30T12:41:46.736Z info: ✅ Database connected successfully
+2026-03-30T12:41:46.769Z info: ✅ Server running on port 5000
+2026-03-30T12:41:51.987Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:41:51.989Z error: Error in user creation: User creation failed
+2026-03-30T12:51:51.355Z info: ✅ Database connected successfully
+2026-03-30T12:51:51.365Z info: ✅ Server running on port 5000
+2026-03-30T12:52:22.021Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:52:22.024Z error: Error in user creation: User creation failed
+2026-03-30T12:52:37.457Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:52:37.460Z error: Error in user creation: User creation failed
+2026-03-30T12:52:59.228Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:52:59.230Z error: Error in user creation: User creation failed
+2026-03-30T12:53:52.630Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:53:52.633Z error: Error in user creation: User creation failed
+2026-03-30T12:54:17.727Z info: ✅ Database connected successfully
+2026-03-30T12:54:17.738Z info: ✅ Server running on port 5000
+2026-03-30T12:54:28.216Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:54:28.218Z error: Error in user creation: User creation failed
+2026-03-30T12:55:20.933Z info: ✅ Database connected successfully
+2026-03-30T12:55:20.948Z info: ✅ Server running on port 5000
+2026-03-30T12:55:24.464Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:55:24.466Z error: Error in user creation: User creation failed
+2026-03-30T12:55:37.381Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:55:37.383Z error: Error in user creation: User creation failed
+2026-03-30T12:55:39.722Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:55:39.723Z error: Error in user creation: User creation failed
+2026-03-30T12:56:03.438Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:56:03.440Z error: Error in user creation: User creation failed
+2026-03-30T12:56:31.184Z info: ✅ Database connected successfully
+2026-03-30T12:56:31.198Z info: ✅ Server running on port 5000
+2026-03-30T12:56:35.425Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:56:35.428Z error: Error in user creation: User creation failed
+2026-03-30T12:57:09.881Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:57:09.883Z error: Error in user creation: User creation failed
+2026-03-30T12:57:16.700Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:57:16.702Z error: Error in user creation: User creation failed
+2026-03-30T12:57:52.430Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T12:57:52.431Z error: Error in user creation: User creation failed
+2026-03-30T13:00:26.946Z info: ✅ Database connected successfully
+2026-03-30T13:00:26.960Z info: ✅ Server running on port 5000
+2026-03-30T13:00:42.841Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:00:42.843Z error: Error in user creation: User creation failed
+2026-03-30T13:01:19.784Z info: ✅ Database connected successfully
+2026-03-30T13:01:19.799Z info: ✅ Server running on port 5000
+2026-03-30T13:01:23.164Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:01:23.166Z error: Error in user creation: User creation failed
+2026-03-30T13:02:05.247Z info: ✅ Database connected successfully
+2026-03-30T13:02:05.260Z info: ✅ Server running on port 5000
+2026-03-30T13:02:10.702Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:02:10.704Z error: Error in user creation: User creation failed
+2026-03-30T13:03:15.184Z info: ✅ Database connected successfully
+2026-03-30T13:03:15.201Z info: ✅ Server running on port 5000
+2026-03-30T13:03:20.810Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:03:20.812Z error: Error in user creation: User creation failed
+2026-03-30T13:03:59.321Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:03:59.323Z error: Error in user creation: User creation failed
+2026-03-30T13:07:23.912Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:07:23.913Z error: Error in user creation: User creation failed
+2026-03-30T13:07:24.653Z info: ✅ Database connected successfully
+2026-03-30T13:07:24.667Z info: ✅ Server running on port 5000
+2026-03-30T13:07:25.563Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:07:25.564Z error: Error in user creation: User creation failed
+2026-03-30T13:07:49.909Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:07:49.911Z error: Error in user creation: User creation failed
+2026-03-30T13:10:18.599Z info: ✅ Database connected successfully
+2026-03-30T13:10:18.612Z info: ✅ Server running on port 5000
+2026-03-30T13:11:36.738Z info: SIGINT received. Shutting down server
+2026-03-30T13:13:19.843Z info: ✅ Database connected successfully
+2026-03-30T13:13:19.861Z info: ✅ Server running on port 5000
+2026-03-30T13:18:25.444Z info: ✅ Database connected successfully
+2026-03-30T13:18:25.457Z info: ✅ Server running on port 5000
+2026-03-30T13:23:12.394Z info: ✅ Database connected successfully
+2026-03-30T13:23:12.405Z info: ✅ Server running on port 5000
+2026-03-30T13:24:11.434Z info: ✅ Database connected successfully
+2026-03-30T13:24:11.446Z info: ✅ Server running on port 5000
+2026-03-30T13:25:01.124Z info: ✅ Database connected successfully
+2026-03-30T13:25:01.136Z info: ✅ Server running on port 5000
+2026-03-30T13:30:17.412Z info: ✅ Database connected successfully
+2026-03-30T13:30:17.423Z info: ✅ Server running on port 5000
+2026-03-30T13:31:56.563Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:31:56.565Z error: Error in user creation: User creation failed
+2026-03-30T13:33:14.711Z error: Error creating user: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:33:53.458Z info: ✅ Database connected successfully
+2026-03-30T13:33:53.469Z info: ✅ Server running on port 5000
+2026-03-30T13:33:58.990Z info: ✅ Database connected successfully
+2026-03-30T13:33:59.003Z info: ✅ Server running on port 5000
+2026-03-30T13:34:30.045Z error: Error in user creation: 
+Invalid `prisma.user.create()` invocation in
+D:\vs code files\fullstack project\ecommerce\backend\src\modules\user\user.repository.ts:5:22
+
+  2 import type { User } from "./user.types.js";
+  3 
+  4 export async function createUserRepo(userData: Omit<User, "id">): Promise<User> {
+→ 5   return prisma.user.create(
+Unique constraint failed on the fields: (`email`)
+2026-03-30T13:38:27.014Z info: ✅ Database connected successfully
+2026-03-30T13:38:27.025Z info: ✅ Server running on port 5000
+2026-03-30T13:38:37.582Z info: ✅ Database connected successfully
+2026-03-30T13:38:37.594Z info: ✅ Server running on port 5000
+2026-03-30T13:38:41.276Z error: Error in user creation: User creation failed
